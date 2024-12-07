@@ -36,7 +36,8 @@ The project work is submitted by providing access to the repository. No changes 
 ### 1.1 Ausgangslage
 
 Um die Fertigkeiten mit der Cloud praktisch zu zeigen, findet im letzten Teil vom Modul 346 eine Projektarbeit in Dreiergruppen statt. Die Dreiergruppen können selbständig gewählt werden. Die Note gilt als Gruppennote und zählt doppelt im Modul 346.
-1.2 Ziele
+
+### 1.2 Ziele
 
 Es sollen die folgenden Ziele in der Projektarbeit erreicht werden:
 
